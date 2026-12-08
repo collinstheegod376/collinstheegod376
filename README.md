@@ -25,6 +25,25 @@ Building high-velocity web apps, self-custodial Solana tooling, and local-first 
 
 ---
 
+### 🏆 2026 Achievements Unlocked
+
+```text
+SEASON: 2026  │  TROPHIES: 7 / 7 UNLOCKED  │  XP: [████████████████████] 100%
+CLASS: Full-Stack / Web3 / AI Engineer     │  SERVER: Lagos, NG
+```
+
+| Status | Achievement | Rarity | Unlock Criteria |
+| :---: | :--- | :---: | :--- |
+| 🥇 | **Dual-Store Shipper** | ![Legendary](https://img.shields.io/badge/LEGENDARY-F59E0B?style=flat-square) | Shipped mobile builds to both the **App Store** and **Play Store** |
+| 🔐 | **Zero-Server Sovereign** | ![Epic](https://img.shields.io/badge/EPIC-8B5CF6?style=flat-square) | Built **[DOT](https://github.com/collinstheegod376/DOT)** — a self-custodial Solana vault with biometric WebAuthn passkeys & air-gapped QR signing |
+| ⛓️ | **Solana Ecosystem Architect** | ![Epic](https://img.shields.io/badge/EPIC-8B5CF6?style=flat-square) | Shipped **7 Solana products** across DeFi, escrow, token risk, RPC radar & AI tracing |
+| ⚡ | **Metal & Shaders** | ![Rare](https://img.shields.io/badge/RARE-06B6D4?style=flat-square) | Wrote **WebGPU (WGSL)** compute shaders for client-side Ed25519 keygen in **[Sol Vanity](https://github.com/collinstheegod376/sol-vanity-)** |
+| 🕷️ | **Local-First Mind** | ![Rare](https://img.shields.io/badge/RARE-06B6D4?style=flat-square) | Built **[Arachnos AI](https://github.com/collinstheegod376/Arachnos-AI)** (60 FPS procedural spiders + private local RAG) & **[Form Scout](https://github.com/collinstheegod376/FORM-SCOUT)** (local OCR) |
+| 🧠 | **Swarm Commander** | ![Rare](https://img.shields.io/badge/RARE-06B6D4?style=flat-square) | Engineered **[Lattice Lab](https://www.latticelab.fun/)** — a 7-agent autonomous research OS for materials science |
+| 🚀 | **High-Velocity Builder** | ![Uncommon](https://img.shields.io/badge/UNCOMMON-10B981?style=flat-square) | Completed **13+ contract & open-source builds** with **95+ Lighthouse** performance |
+
+---
+
 ### Tech Stack
 
 <p align="center">
